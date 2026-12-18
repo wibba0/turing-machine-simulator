@@ -1,0 +1,5 @@
+# build outputs
+/tmsim
+*.exe
+/dist/
+*.zip
